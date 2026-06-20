@@ -1,2 +1,1 @@
-# Sameer_Task15
-Sameer_Task15
+I learn how to use add and function by completing this assignment i prasticed some question like find maximum element in arr and find sum of all element in arr and count odd element in this arr 
